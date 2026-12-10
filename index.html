@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="mono" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Selamawit Tesfaye — FinTech Product Leader</title>
+  <meta name="description" content="Selamawit Tesfaye — Senior FinTech Product Manager & Software Engineer, Addis Ababa." />
+  <meta name="theme-color" content="#fafafa" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var t = localStorage.getItem('theme') || 'light';
+      var p = localStorage.getItem('palette');
+      d.setAttribute('data-theme', t);
+      if (p === 'navy') p = 'ink';
+      if (p === 'mono' || p === 'ink') d.setAttribute('data-palette', p);
+    })();
+  </script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="bar" id="bar">
+    <div class="bar-actions">
+      <button class="icon-btn" id="shareBtn" aria-label="Share profile"><i class="ph ph-share-network"></i></button>
+      <button class="icon-btn" id="themeToggle" aria-label="Switch light or dark mode"><i class="ph ph-sun i-sun"></i><i class="ph ph-moon i-moon"></i></button>
+      <button class="icon-btn" id="settingsBtn" aria-label="Appearance settings" aria-expanded="false" aria-controls="settings"><i class="ph ph-gear-six"></i></button>
+    </div>
+  </header>
+
+  <div class="settings" id="settings" role="dialog" aria-label="Appearance settings">
+    <div class="settings-h"><b>Appearance</b><button id="settingsClose" aria-label="Close settings"><i class="ph ph-x"></i></button></div>
+    <p class="settings-l">Theme</p>
+    <div class="swatches">
+      <button class="swatch sw-mono" data-set-palette="mono" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Monochrome</button>
+      <button class="swatch sw-ink" data-set-palette="ink" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Ink &amp; Paper</button>
+    </div>
+    <p class="settings-l">Mode</p>
+    <div class="segmented">
+      <button data-set-theme="light" aria-pressed="false"><i class="ph ph-sun"></i>Light</button>
+      <button data-set-theme="dark" aria-pressed="false"><i class="ph ph-moon"></i>Dark</button>
+    </div>
+  </div>
+
+  <div class="layout" id="top">
+
+    <!-- ================= PROFILE ================= -->
+    <aside class="profile">
+      <div class="photo rise r1">
+        <img src="https://images.unsplash.com/photo-1598554563873-55ef9dd8428b?w=480&h=480&fit=crop&crop=faces" alt="Selamawit Tesfaye" width="480" height="480" />
+        <span class="badge"><i class="ph ph-seal-check"></i>Open to work</span>
+      </div>
+
+      <h1 class="rise r2">Selamawit Tesfaye</h1>
+      <p class="role rise r3">Senior <b>FinTech</b> Product Manager<br />&amp; Software Engineer</p>
+      <p class="loc rise r3"><i class="ph ph-map-pin"></i>Addis Ababa, Ethiopia</p>
+
+      <nav class="icons rise r4" aria-label="Contact and social links">
+        <a href="tel:+251911482736" aria-label="Call"><i class="ph ph-phone"></i></a>
+        <a href="https://wa.me/251911482736" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+        <a href="mailto:selamawit.tesfaye@example.com" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+        <a href="https://www.linkedin.com/in/selamawit-tesfaye" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+        <a href="https://github.com/selamawit-tesfaye" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+      </nav>
+
+      <div class="actions rise r5" id="heroActions">
+        <button class="btn btn-lime" data-vcard><i class="ph ph-user-plus"></i>Save contact</button>
+        <button class="btn btn-dark" data-doc="docs/resume.pdf" data-doc-title="Resume" data-doc-name="Selamawit_Tesfaye_Resume.pdf" data-doc-kind="pdf"><i class="ph ph-file-text"></i>Resume</button>
+      </div>
+
+      <div class="bento rise r6">
+        <div><p class="n"><span data-count="9">9</span>+</p><span>Years</span></div>
+        <div><p class="n"><span data-count="48">48</span>k+</p><span>Merchants</span></div>
+        <div><p class="n">ETB <span data-count="1.4" data-dec="1">1.4</span>B</p><span>Monthly volume</span></div>
+      </div>
+    </aside>
+
+    <!-- ================= CONTENT ================= -->
+    <main class="content">
+
+      <section class="sec" id="about">
+        <h2>About</h2>
+        <p class="about">I build digital payments and mobile-money products used by millions of Ethiopians — bridging engineering, business and policy, with a focus on women-owned businesses and rural communities.</p>
+      </section>
+
+      <section class="sec" id="experience">
+        <h2>Experience</h2>
+        <div class="more-list" data-more="2">
+        <details class="job" open>
+          <summary><span class="job-t"><b>Head of Product — Payments</b><small>Lemlem Pay</small></span><em>2022 – Now</em><i class="ph ph-caret-down"></i></summary>
+          <ul>
+            <li>QR merchant payments adopted by 48,000+ small businesses</li>
+            <li>Monthly volume grown from ETB 120M to ETB 1.4B in 24 months</li>
+            <li>Leads a 22-person product &amp; engineering team — 55% women</li>
+            <li>Amharic &amp; Afaan Oromo USSD flow that tripled rural sign-ups</li>
+          </ul>
+        </details>
+        <details class="job">
+          <summary><span class="job-t"><b>Senior Product Manager</b><small>Lemlem Pay</small></span><em>2020 – 22</em><i class="ph ph-caret-down"></i></summary>
+          <ul>
+            <li>Shipped bill payments for electricity, water and school fees</li>
+            <li>Cut failed transactions from 6.2% to 1.1%</li>
+            <li>Led product side of National Bank of Ethiopia licensing</li>
+          </ul>
+        </details>
+        <details class="job">
+          <summary><span class="job-t"><b>Product Owner — Digital Health</b><small>Tena Health</small></span><em>2018 – 19</em><i class="ph ph-caret-down"></i></summary>
+          <ul>
+            <li>E-prescription platform used in 35 clinics</li>
+            <li>Digitized maternal-health follow-up for 12,000 mothers</li>
+          </ul>
+        </details>
+        <details class="job">
+          <summary><span class="job-t"><b>Software Engineer</b><small>Addis Data Collective</small></span><em>2017 – 18</em><i class="ph ph-caret-down"></i></summary>
+          <ul>
+            <li>SMS price-information service reaching 25,000 farmers</li>
+          </ul>
+        </details>
+        </div>
+      </section>
+
+      <section class="sec" id="projects">
+        <h2>Projects <a class="more" href="https://github.com/selamawit-tesfaye" target="_blank" rel="noopener">GitHub <i class="ph ph-arrow-up-right"></i></a></h2>
+        <div class="rail">
+          <a class="project" href="https://github.com/selamawit-tesfaye/merchant-qr" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1771495604392-2008757fb32a?w=640&h=400&fit=crop" alt="" loading="lazy" />
+            <div><span class="kind">Payments</span><b>Lemlem Merchant QR</b><p>Scan-to-pay for shops, taxis and market vendors with instant settlement.</p></div>
+          </a>
+          <a class="project" href="https://github.com/selamawit-tesfaye/equb-digital" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1647316703389-e114712500e5?w=640&h=400&fit=crop" alt="" loading="lazy" />
+            <div><span class="kind">Savings</span><b>Equb Digital</b><p>The traditional rotating savings group, digitized with automated payouts.</p></div>
+          </a>
+          <a class="project" href="https://github.com/selamawit-tesfaye/enat-care" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1686143293611-85158a1a9370?w=640&h=400&fit=crop" alt="" loading="lazy" />
+            <div><span class="kind">Health</span><b>Enat Care</b><p>SMS follow-up helping health workers track antenatal visits.</p></div>
+          </a>
+          <a class="project" href="https://github.com/selamawit-tesfaye/shetrades-dashboard" target="_blank" rel="noopener">
+            <img src="https://images.unsplash.com/photo-1624314138470-5a2f24623f10?w=640&h=400&fit=crop" alt="" loading="lazy" />
+            <div><span class="kind">Data</span><b>SheTrades Addis Dashboard</b><p>Tracks credit access and revenue growth for 3,000 women-owned SMEs.</p></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="sec" id="skills">
+        <h2>Skills</h2>
+        <div class="skillcard">
+          <div class="sk-row">
+            <p class="sk-l">Expertise</p>
+            <ul class="tags">
+              <li>Product Strategy</li>
+              <li>Payments &amp; Mobile Money</li>
+              <li>Agile / Scrum</li>
+              <li>Data Analytics</li>
+              <li>SQL</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="sk-row">
+            <p class="sk-l">Languages</p>
+            <p class="lang-line"><span><b>Amharic</b> Native</span><span><b>English</b> Fluent</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="education">
+        <h2>Education &amp; Certificates</h2>
+        <ul class="rows more-list" data-more="3">
+          <li><span><b>MBA, Finance &amp; Digital Innovation</b><small>Addis Ababa University · 2020</small></span><em>3.88</em></li>
+          <li><span><b>BSc Software Engineering</b><small>Addis Ababa Institute of Technology · 2017</small></span><em>3.79</em></li>
+          <li><span><b>Project Management Professional</b><small>PMI · 2023</small></span></li>
+          <li><span><b>AWS Certified Cloud Practitioner</b><small>Amazon Web Services · 2022</small></span></li>
+          <li><span><b>Google Data Analytics</b><small>Google / Coursera · 2021</small></span></li>
+          <li><span><b>Professional Scrum Product Owner I</b><small>Scrum.org · 2020</small></span></li>
+        </ul>
+      </section>
+
+      <section class="sec" id="awards">
+        <h2>Awards</h2>
+        <ul class="rows more-list" data-more="2">
+          <li><span><b>Woman FinTech Leader of the Year</b><small>Habesha Women in Tech Awards · 2024</small></span></li>
+          <li><span><b>Financial Inclusion Innovation Prize</b><small>Addis Innovation Week · 2023</small></span></li>
+          <li><span><b>Top 30 Under 30 — East African Tech</b><small>East Africa Tech Review · 2021</small></span></li>
+        </ul>
+      </section>
+
+      <section class="sec" id="publications">
+        <h2>Publications</h2>
+        <ul class="rows pubs more-list" data-more="2">
+          <li><span><b>Designing Mobile Money for Ethiopia's Informal Economy</b><small>Medium · 2024</small></span><a class="mini" href="#" data-placeholder aria-label="Read article"><i class="ph ph-arrow-up-right"></i></a></li>
+          <li><span><b>Digitizing Equb: Trust, Tradition and Technology</b><small>Addis Fortune (Op-Ed) · 2023</small></span><a class="mini" href="#" data-placeholder aria-label="Read article"><i class="ph ph-arrow-up-right"></i></a></li>
+          <li><span><b>Closing the Gender Gap in Digital Financial Services</b><small>Women in FinTech Africa · 2022</small></span><a class="mini" href="#" data-placeholder aria-label="Read article"><i class="ph ph-arrow-up-right"></i></a></li>
+          <li><span><b>Building Amharic-First USSD Experiences</b><small>Dev.to · 2021</small></span><a class="mini" href="#" data-placeholder aria-label="Read article"><i class="ph ph-arrow-up-right"></i></a></li>
+        </ul>
+      </section>
+
+      <section class="sec" id="references">
+        <h2>References</h2>
+        <div class="rail refs">
+          <div class="ref"><span class="ini">HB</span><b>Dr. Hirut Bekele</b><small>CEO · Lemlem Pay S.C.</small><span class="ref-a"><a class="mini" href="tel:+251911204518" aria-label="Call Dr. Hirut Bekele"><i class="ph ph-phone"></i></a><a class="mini" href="mailto:hirut.bekele@example.com" aria-label="Email Dr. Hirut Bekele"><i class="ph ph-envelope-simple"></i></a></span></div>
+          <div class="ref"><span class="ini">MA</span><b>Meseret Alemu</b><small>CTO · Tena Health Systems</small><span class="ref-a"><a class="mini" href="tel:+251912337640" aria-label="Call Meseret Alemu"><i class="ph ph-phone"></i></a><a class="mini" href="mailto:meseret.alemu@example.com" aria-label="Email Meseret Alemu"><i class="ph ph-envelope-simple"></i></a></span></div>
+          <div class="ref"><span class="ini">TH</span><b>Prof. Tsion Hailemariam</b><small>Assoc. Professor of Finance · Addis Ababa University</small><span class="ref-a"><a class="mini" href="tel:+251914760093" aria-label="Call Prof. Tsion Hailemariam"><i class="ph ph-phone"></i></a><a class="mini" href="mailto:tsion.h@example.com" aria-label="Email Prof. Tsion Hailemariam"><i class="ph ph-envelope-simple"></i></a></span></div>
+          <div class="ref"><span class="ini">BG</span><b>Bethlehem Girma</b><small>Programme Director · SheTrades Addis</small><span class="ref-a"><a class="mini" href="tel:+251913558271" aria-label="Call Bethlehem Girma"><i class="ph ph-phone"></i></a><a class="mini" href="mailto:bethlehem.girma@example.com" aria-label="Email Bethlehem Girma"><i class="ph ph-envelope-simple"></i></a></span></div>
+        </div>
+      </section>
+
+      <section class="cta" id="contact">
+        <h2>Let's build something inclusive.</h2>
+        <p>Open to product leadership and advisory roles.</p>
+        <a class="btn btn-black" href="mailto:selamawit.tesfaye@example.com"><i class="ph ph-envelope-simple"></i>Send an email</a>
+      </section>
+
+      <footer class="foot">© <span id="year"></span> Selamawit Tesfaye</footer>
+    </main>
+  </div>
+
+  <!-- sticky mobile actions -->
+  <div class="dock" id="dock">
+    <button class="btn btn-lime" data-vcard><i class="ph ph-user-plus"></i>Save contact</button>
+    <a class="icon-btn lg" href="tel:+251911482736" aria-label="Call"><i class="ph ph-phone"></i></a>
+    <a class="icon-btn lg" href="https://wa.me/251911482736" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+  </div>
+
+  <div class="modal" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewerTitle" hidden>
+    <div class="sheet">
+      <div class="sheet-h"><b id="viewerTitle">Document</b><span><button class="mini" id="viewerDl" aria-label="Download"><i class="ph ph-download-simple"></i></button><button class="mini" data-close aria-label="Close"><i class="ph ph-x"></i></button></span></div>
+      <div class="sheet-b" id="viewerBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
