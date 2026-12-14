@@ -18,7 +18,7 @@
       var p = localStorage.getItem('palette');
       d.setAttribute('data-theme', t);
       if (p === 'navy') p = 'ink';
-      if (p === 'mono' || p === 'ink') d.setAttribute('data-palette', p);
+      if (['mono', 'ink', 'forest', 'oxblood', 'clay', 'steel', 'ochre'].indexOf(p) > -1) d.setAttribute('data-palette', p);
     })();
   </script>
 </head>
@@ -37,8 +37,13 @@
     <div class="settings-h"><b>Appearance</b><button id="settingsClose" aria-label="Close settings"><i class="ph ph-x"></i></button></div>
     <p class="settings-l">Theme</p>
     <div class="swatches">
-      <button class="swatch sw-mono" data-set-palette="mono" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Monochrome</button>
-      <button class="swatch sw-ink" data-set-palette="ink" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Ink &amp; Paper</button>
+      <button class="swatch" data-set-palette="mono" style="--d1:#0a0a0a;--d2:#a3a3a3;--d3:#fafafa" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Monochrome</button>
+      <button class="swatch" data-set-palette="ink" style="--d1:#1f2d44;--d2:#c9b38a;--d3:#f5f2ec" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Ink &amp; Paper</button>
+      <button class="swatch" data-set-palette="forest" style="--d1:#1f4a35;--d2:#8fb59a;--d3:#f4f3ee" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Forest</button>
+      <button class="swatch" data-set-palette="oxblood" style="--d1:#6b2737;--d2:#c98b8b;--d3:#f6f3f0" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Oxblood</button>
+      <button class="swatch" data-set-palette="clay" style="--d1:#b4593a;--d2:#d08c6a;--d3:#f3f3f1" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Slate &amp; Clay</button>
+      <button class="swatch" data-set-palette="steel" style="--d1:#2f4a62;--d2:#8fa8c2;--d3:#f4f5f6" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Steel</button>
+      <button class="swatch" data-set-palette="ochre" style="--d1:#8a6420;--d2:#d4a24c;--d3:#f6f4ef" aria-pressed="false"><span class="dots"><i></i><i></i><i></i></span>Charcoal &amp; Ochre</button>
     </div>
     <p class="settings-l">Mode</p>
     <div class="segmented">
