@@ -14,8 +14,8 @@
     document.querySelectorAll('[data-set-palette]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.setPalette === pal); });
     document.querySelectorAll('[data-set-theme]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.setTheme === mode); });
   }
-  function setMode(m) { root.setAttribute('data-theme', m); localStorage.setItem('theme', m); syncUI(); }
-  function setPalette(p) { root.setAttribute('data-palette', p); localStorage.setItem('palette', p); syncUI(); }
+  function setMode(m) { root.setAttribute('data-theme', m); localStorage.setItem('pf-theme', m); syncUI(); }
+  function setPalette(p) { root.setAttribute('data-palette', p); localStorage.setItem('pf-palette', p); syncUI(); }
   syncUI();
 
   document.getElementById('themeToggle').addEventListener('click', function () {

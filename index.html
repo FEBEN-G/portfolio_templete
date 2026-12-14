@@ -10,12 +10,12 @@
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=7" />
   <script>
     (function () {
       var d = document.documentElement;
-      var t = localStorage.getItem('theme') || 'light';
-      var p = localStorage.getItem('palette');
+      var t = localStorage.getItem('pf-theme') || 'light';
+      var p = localStorage.getItem('pf-palette');
       d.setAttribute('data-theme', t);
       if (p === 'navy') p = 'ink';
       if (['mono', 'ink', 'forest', 'oxblood', 'clay', 'steel', 'ochre'].indexOf(p) > -1) d.setAttribute('data-palette', p);
@@ -238,6 +238,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>
