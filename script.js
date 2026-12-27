@@ -165,6 +165,10 @@
     });
   });
 
+  document.querySelectorAll('[data-download]').forEach(function (b) {
+    b.addEventListener('click', function () { download(b.dataset.download, b.dataset.docName || 'document'); });
+  });
+
   // ---- Share ----
   document.getElementById('shareBtn').addEventListener('click', function () {
     var data = { title: 'Selamawit Tesfaye', text: 'FinTech product leader', url: location.href };
